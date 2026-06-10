@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Noto Serif", serif;
+    background-color: burlywood;
+}
+
+h1{
+    background-color: indianred;
+    color: burlywood;
+    -webkit-text-stroke: 1px black;
+    text-align: center;
+    padding: 10px;
+}
+
+button{
+    background-color: indianred;
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+}
+
+td{
+    padding: 5px;
+    width: 100px;
+}
+
+#save{
+    margin: 10px;
+    width: 250px;
+}
+
+#table{
+    margin-top: 20px;
+    border: none;
+    border-color: black;
+    border-collapse: collapse;
+}
+
+.one{
+    width: 500px;
+}
+
+#del{
+    background-color: crimson;
+    padding: 10px;
+    width: 100px;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input{
+    background: none;
+    border: none;
+    border-bottom: 2px black solid;
+}
+
+select{
+    background: none;
+    border: none;
+    font-size: medium;
+}
+
+form{
+    background: none;
+}

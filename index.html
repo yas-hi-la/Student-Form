@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Student Form</title>
+</head>
+<body>
+    <h1>STUDENT FORM</h1>
+
+    <div>
+        <form id = "form">
+        <table>
+            <tr>
+                <td>Name</td>
+                <td><input type="text" id="name"></td>
+            </tr>
+
+            <tr>
+                <td>Age</td>
+                <td><input type="number" id="age"></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td><input type="radio" name="Gender" value="Male">Male <input type="radio" name="Gender" value="Female">Female</td>
+            </tr>
+
+            <tr>
+                <td>Course</td>
+                <td>
+                    <select id="course">
+                        <option>HTML</option>
+                        <option>CSS</option>
+                        <option>JavaScript</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>E-mail</td>
+                <td><input type="email" id="email"></td>
+            </tr>
+        </table>
+    </form>
+    <button onclick="adddata()">Save</button>
+
+    </div>
+ 
+    <table border="1" id="table">
+        <tr>
+            <td class="one">NAME</td>
+            <td class="one">AGE</td>
+            <td class="one">COURSE</td>
+            <td class="one">GENDER</td>
+            <td class="one">EMAIL</td>
+            <td class="one">ACTION</td>
+        </tr>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
